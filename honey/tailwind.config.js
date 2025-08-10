@@ -1,0 +1,1 @@
+export default { content:['./index.html','./src/**/*.{js,jsx}'], theme:{ extend:{ colors:{ honey:{ bg:'#0B0B10', primary:'#7A3CF0', neon:'#B280FF'}}, boxShadow:{glow:'0 10px 30px rgba(122,60,240,0.25)'}, borderRadius:{'2xl':'1.25rem'} }}, plugins:[] }
